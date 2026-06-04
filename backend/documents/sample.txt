@@ -1,0 +1,5 @@
+Django is a Python web framework.
+
+JWT authentication is used for secure login.
+
+FAISS is used for semantic search.
